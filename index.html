@@ -3,131 +3,25 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#fcfbf7">
-  <title>Orchard House · Floor plans &amp; walkthrough</title>
+  <title>Orchard House · Design gallery</title>
   <link rel="icon" href="assets/tree.svg">
-  <link rel="stylesheet" href="styles.css">
-  <script defer src="assets/house.js"></script>
-  <script defer src="orbit.js"></script>
-  <script defer src="app.js"></script>
+  <link rel="stylesheet" href="gallery.css">
+  <script defer src="studies.js"></script>
+  <script defer src="gallery.js"></script>
 </head>
-<body id="top">
-<div style="background:#1d4036;color:#fcfbf7;padding:22px 5vw;display:flex;align-items:center;flex-wrap:wrap;gap:16px 26px;font:500 16px/1.35 system-ui">
-<div style="margin-right:auto"><div style="letter-spacing:.16em;font-size:11px;color:#d7ddc4;margin-bottom:6px">ORCHARD HOUSE &nbsp; / &nbsp; OWNER STUDY</div><div style="font:normal clamp(24px,3vw,36px) Georgia">V46 · Stair and guest bath</div></div>
-<a style="background:#fcfbf7;padding:12px 16px;border-radius:4px;color:#1d4036;text-decoration:none" href="v46/">Explore V46 →</a>
-<a style="color:inherit" href="v46/#film">Play film</a><a style="color:inherit" href="#main">Earlier plan · V32 ↓</a></div>
-  <main class="wrap" aria-label="Orchard House">
-    <section id="main" class="floor" aria-labelledby="mainTitle">
-      <div class="intro">
-        <span class="label">01 &nbsp; / &nbsp; Floor plan</span>
-        <h2 id="mainTitle">Main floor</h2>
-        <p>From the front porch, the foyer looks through the great room to the orchard. The kitchen and family room sit to the left, with a private wing to the right.</p>
-        <div class="jumps">
-          <h3>In the walkthrough</h3>
-          <a href="#tour" data-time="21">Foyer <time>0:21</time></a>
-          <a href="#tour" data-time="45">¾ bath <time>0:45</time></a>
-          <a href="#tour" data-time="54">Great room <time>0:54</time></a>
-          <a href="#tour" data-time="88">Kitchen <time>1:28</time></a>
-          <a href="#tour" data-time="143">Private wing <time>2:23</time></a>
-        </div>
-      </div>
-      <figure>
-        <a class="enlarge" href="assets/main.png" aria-label="Enlarge main floor plan">
-          <img src="assets/main.webp" width="2280" height="1692" alt="Main floor with dining patio at the rear left, central stair beside the ¾ bath, and laundry between the private hall and garage.">
-          <span>Enlarge</span>
-        </a>
-        <figcaption><span>↑ &nbsp; Orchard</span><span>Front entry &nbsp; ↓</span></figcaption>
-      </figure>
+<body>
+  <header>
+    <a class="brand" href="./"><img src="assets/tree.svg" alt="" width="36" height="36">Orchard House</a>
+    <a class="action" href="compare/">Compare plans ↗</a>
+  </header>
+  <main>
+    <section id="latest" aria-label="Latest design"></section>
+    <section class="archive">
+      <h2>Earlier designs</h2>
+      <div id="previous"></div>
     </section>
-    <section id="upper" class="floor" aria-labelledby="upperTitle">
-      <div class="intro">
-        <span class="label">02 &nbsp; / &nbsp; Floor plan</span>
-        <h2 id="upperTitle">Upper floor</h2>
-        <p>The gallery connects the bedrooms above the foyer. The primary suite opens onto an orchard-facing balcony. The space over the garage is unfinished.</p>
-        <div class="jumps">
-          <h3>In the walkthrough</h3>
-          <a href="#tour" data-time="188">Main stair &amp; gallery <time>3:08</time></a>
-          <a href="#tour" data-time="217">Bedroom 3 <time>3:37</time></a>
-          <a href="#tour" data-time="224">Shared bathroom <time>3:44</time></a>
-          <a href="#tour" data-time="230">Bedroom 2 <time>3:50</time></a>
-          <a href="#tour" data-time="238">Primary suite <time>3:58</time></a>
-        </div>
-      </div>
-      <figure>
-        <a class="enlarge" href="assets/upper.png" aria-label="Enlarge upper floor plan">
-          <img loading="lazy" src="assets/upper.webp" width="1818" height="1650" alt="Upper floor with Bedroom 2 and the shared bath on the left, Bedroom 3 at the front and the primary suite on the right beside the private stair.">
-          <span>Enlarge</span>
-        </a>
-        <figcaption><span>↑ &nbsp; Orchard</span><span>Front of house &nbsp; ↓</span></figcaption>
-      </figure>
-    </section>
-    <section id="tour" aria-labelledby="tourTitle">
-      <div class="heading">
-        <div><span class="label">03 &nbsp; / &nbsp; Video &nbsp; · &nbsp; 4:44</span><h2 id="tourTitle">House walkthrough</h2></div>
-        <label class="chapters">Jump to a room
-          <select id="chapters">
-            <option value="0">0:00  ·  The front approach</option>
-            <option value="21">0:21  ·  Foyer</option>
-            <option value="30">0:30  ·  Looking back at the entry</option>
-            <option value="37">0:37  ·  The paneled divider</option>
-            <option value="45">0:45  ·  Shower bath</option>
-            <option value="54">0:54  ·  Through the orchard arch</option>
-            <option value="65">1:05  ·  Great room</option>
-            <option value="73">1:13  ·  Great room to dining area</option>
-            <option value="80">1:20  ·  Family room</option>
-            <option value="88">1:28  ·  Into the kitchen</option>
-            <option value="97">1:37  ·  Kitchen pantry</option>
-            <option value="103">1:43  ·  Island and dining area</option>
-            <option value="110">1:50  ·  Dining patio</option>
-            <option value="117">1:57  ·  The garden side</option>
-            <option value="124">2:04  ·  Laundry and garage entry</option>
-            <option value="133">2:13  ·  Side-entry garage</option>
-            <option value="138">2:18  ·  The recessed entrance</option>
-            <option value="143">2:23  ·  Private hallway</option>
-            <option value="150">2:30  ·  Hall bathroom</option>
-            <option value="155">2:35  ·  Bedroom 1</option>
-            <option value="163">2:43  ·  Flex room</option>
-            <option value="170">2:50  ·  Private stair</option>
-            <option value="188">3:08  ·  Main stair and upper gallery</option>
-            <option value="217">3:37  ·  Bedroom 3</option>
-            <option value="224">3:44  ·  Shared bathroom</option>
-            <option value="230">3:50  ·  Bedroom 2</option>
-            <option value="238">3:58  ·  Into the primary suite</option>
-            <option value="246">4:06  ·  Walk-in closet</option>
-            <option value="251">4:11  ·  Bath and wet room</option>
-            <option value="258">4:18  ·  Bedroom and balcony doors</option>
-            <option value="267">4:27  ·  Orchard balcony</option>
-            <option value="273">4:33  ·  The orchard elevation</option>
-          </select>
-        </label>
-      </div>
-      <video controls playsinline preload="none" poster="assets/poster.jpg" src="assets/walkthrough.mp4" aria-label="Silent tour of both floors, with room titles and a moving floor plan marker"></video>
-      <div class="caption"><span>Follow the moving dot on the plan to see where you are.</span><a href="assets/walkthrough.mp4">Open video ↗</a></div>
-    </section>
-    <section id="orbit" aria-labelledby="orbitTitle">
-      <div class="heading">
-        <div><span class="label">04 &nbsp; / &nbsp; Interactive</span><h2 id="orbitTitle">Exterior</h2></div>
-      </div>
-      <div id="stage">
-        <img loading="lazy" id="elevation" src="assets/front.jpg" alt="Front elevation with three dormers, a brick entry arch and shuttered windows">
-        <canvas hidden tabindex="0" aria-label="3D exterior of Orchard House. Use arrow keys to orbit, plus or minus to zoom, and R to reset."></canvas>
-      </div>
-      <div id="controls" role="group" aria-label="Exterior view controls" hidden>
-        <button id="out" aria-label="Zoom out">−</button><button id="in" aria-label="Zoom in">+</button><button id="reset">Reset</button>
-      </div>
-      <div class="caption"><span id="hint" role="status">Front elevation</span>
-        <span class="still"><a href="assets/front.jpg">Front ↗</a><a href="assets/orchard.jpg">Orchard side ↗</a></span>
-      </div>
-    </section>
+    <noscript><a href="v46/">V46</a> · <a href="v32/">V32</a> · <a href="v0/">Original plan</a></noscript>
   </main>
-  <footer class="wrap"><span>Orchard House &nbsp; · &nbsp; Design study V32</span><a href="v0/index.html">Original plan (V0) ↗</a><a href="#top">Back to top ↑</a></footer>
-  <dialog aria-labelledby="zoomTitle">
-    <div class="zoomBar">
-      <strong id="zoomTitle"></strong>
-      <button id="smaller" aria-label="Zoom plan out">−</button><button id="bigger" aria-label="Zoom plan in">+</button>
-      <button id="fit">Fit</button><button id="close" autofocus>Close</button>
-    </div>
-    <div id="sheet" tabindex="0" aria-label="Drag to pan the enlarged plan"><img alt="" draggable="false"></div>
-  </dialog>
+  <footer>Orchard House &nbsp; / &nbsp; Concept studies for discussion</footer>
 </body>
 </html>

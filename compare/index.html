@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Compare floor plans · Orchard House</title>
+  <link rel="icon" href="../assets/tree.svg">
+  <link rel="stylesheet" href="../gallery.css">
+  <script defer src="../studies.js"></script>
+  <script defer src="compare.js"></script>
+</head>
+<body class="compare">
+  <header>
+    <a class="brand" href="../"><img src="../assets/tree.svg" alt="" width="36" height="36">Orchard House</a>
+    <a href="../">All designs</a>
+  </header>
+  <main>
+    <div class="tools">
+      <h1>Compare plans</h1>
+      <nav aria-label="Floor">
+        <button id="first" aria-pressed="true">Main floor</button>
+        <button id="upper" aria-pressed="false">Upper floor</button>
+      </nav>
+    </div>
+    <p id="hint" aria-live="polite"></p>
+    <div class="pair">
+      <section><div class="tools"><select id="left" aria-label="First design"></select><a>Open study ↗</a></div>
+        <a class="sheet"><img alt=""></a></section>
+      <section><div class="tools"><select id="right" aria-label="Second design"></select><a>Open study ↗</a></div>
+        <a class="sheet"><img alt=""></a></section>
+    </div>
+    <noscript>Enable JavaScript to compare the plans.</noscript>
+  </main>
+</body>
+</html>
